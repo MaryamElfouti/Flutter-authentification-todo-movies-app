@@ -9,9 +9,9 @@ L'objectif est de proposer une interface moderne et simple, accessible depuis un
 ## **Fonctionnalités principales**
 
 - Authentification avec vérification des champs (email et mot de passe).
-- Messages d'erreur en cas de champ vide ou d'email invalide.
+- Messages d'erreur en cas de champ vide .
 - Menu latéral (Drawer) pour naviguer entre les différentes sections.
-- ToDo List : ajouter, modifier et consulter des tâches.
+- ToDo List : ajouter, modifier, supprimer et consulter des tâches.
 - Section Films : page d'accueil, cartes de films et pages de détails.
 
 ## **Technologies utilisées**
