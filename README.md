@@ -75,13 +75,13 @@ L'objectif est de proposer une interface moderne et simple, accessible depuis un
 1. Cloner le projet :
 
 ```bash
-git clone URL_DU_REPOSITORY
+git clone https://github.com/MaryamElfouti/Flutter-authentification-todo-movies-app
 ```
 
 2. Accéder au dossier du projet :
 
 ```bash
-cd NOM_DU_PROJET
+cd Flutter-authentification-todo-movies-app
 ```
 
 3. Installer les dépendances :
